@@ -13,6 +13,7 @@ Hands-on Cisco Packet Tracer networking labs prepared for **IT Support** and **N
 | Static Routing | `static_routing/` | Manual next-hop/exit-interface routing & `tracert` |
 | Floating Static Routing | `floating_static_routing/` | Backup route via Administrative Distance |
 | EIGRP (Loopback & Passive Interface) | `eigrp/` | Dynamic routing, loopback advertisement, passive interfaces |
+| OSPF (Area 0 & Default Route) | `ospf_prac/` | Single-area OSPF, default-information originate, return route |
 
 ## Switching Labs
 | Lab | Folder | Key Focus |
